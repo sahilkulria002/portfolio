@@ -22,7 +22,7 @@ $docs = @{
 foreach ($src in $docs.Keys) {
   $url = "file:///" + ((Join-Path $svm $src) -replace '\\', '/')
   $pdf = Join-Path $out $docs[$src]
-  & $browser --headless=new --disable-gpu --no-pdf-header-footer --run-all-compositor-stages-before-draw `
+  & $browser --headless=new --user-data-dir="$env:TEMP\pdf-build-profile" --no-first-run --disable-gpu --no-pdf-header-footer --run-all-compositor-stages-before-draw `
     --virtual-time-budget=8000 "--print-to-pdf=$pdf" $url 2>$null | Out-Null
   Start-Sleep -Milliseconds 500
   if (Test-Path $pdf) { Write-Host "OK  $($docs[$src])" } else { Write-Host "FAILED  $src" }

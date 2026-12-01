@@ -35,3 +35,7 @@ materials/
 
 # Original student photos/videos (large, local only). Web-sized copies go in svm-dhukra/img/
 svm-dhukra/media/
+
+# Secrets (API keys) - never commit
+.env
+.env.*
