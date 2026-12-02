@@ -10,8 +10,8 @@ assets/img/                    Portrait and favicon
 
 svm-dhukra/
   index.html                   SVM Dhukra school page: lab, student projects, approach, plans
-  partner.html                 Sponsor page (the link to email suppliers). Add ?for=Robocraze to show
-                               "Prepared for Robocraze" at the top
+  partner.html                 Sponsor page (the link to email suppliers). Add ?for=CompanyName to show
+                               "Prepared for CompanyName" at the top
   svm-data.js                  ★ ALL school content: stats, projects, videos, requirements, tiers
   svm-render.js                Renders svm-data.js into the pages (no need to edit)
   svm.css / doc.css            Page styles / A4 print-document styles

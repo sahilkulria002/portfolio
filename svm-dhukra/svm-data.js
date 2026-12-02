@@ -44,7 +44,7 @@ window.SVM_DATA = {
     { name: "Project materials", note: "Building and mounting models" }
   ],
 
-  suppliers: ["Robocraze (approx. ₹10,000–₹15,000)", "Robu.in", "Amazon"],
+  suppliers: ["Robu.in", "Amazon"],
 
   /* ---------- Student projects (verified only) ----------
   Example (copy, uncomment, fill):
