@@ -308,17 +308,20 @@ window.SVM_DATA = {
       { name: "360° LiDAR scanner (RPLIDAR A1 class) / TF-Luna", priority: "Future", use: "Mapping and autonomous navigation" }
     ]},
     { category: "Robotic arm & motion control", items: [
-      { name: "NEMA 17 stepper motors (17HS4401, 1.8°)", priority: "High", use: "Joint actuation for the lab's robotic arms" },
-      { name: "TMC2209 / A4988 / DRV8825 stepper drivers", priority: "High", use: "Quiet, precise micro-stepping of arm joints" },
-      { name: "AS5600 12-bit magnetic angle encoder (with diametric magnet)", priority: "High", use: "Measuring real joint angles for closed-loop arm control" },
-      { name: "MG996R / DS3218 (20 kg·cm) high-torque servos", priority: "High", use: "Grippers, wrists and lighter arm joints" },
+      { name: "60 kg·cm digital servos (DS5160 class, metal gear, 270°)", priority: "High", use: "Shoulder, elbow and wrist joints that carry real payloads" },
+      { name: "NEMA 23 stepper motors (23HS series, 1.9–3 N·m)", priority: "High", use: "Base and shoulder joints of the large arms" },
+      { name: "DM542 / DM556 / TB6600 digital stepper drivers", priority: "High", use: "Driving NEMA 23 axes at 24–48 V with smooth micro-stepping" },
+      { name: "NEMA 17 stepper motors (17HS4401 / 17HS8401) + TMC2209 drivers", priority: "High", use: "Lighter joints, wrists and grippers" },
+      { name: "AS5600 / AS5048A magnetic angle encoders (12–14 bit)", priority: "High", use: "Measuring true joint angles for closed-loop control" },
+      { name: "36 V / 48 V SMPS (Mean Well LRS-350 class) + 7.4 V 20 A servo supply", priority: "High", use: "Clean, high-current power for steppers and big servos" },
+      { name: "NEMA 23 closed-loop steppers with drivers (HSS57 / HBS57 class)", priority: "Medium", use: "Heavy joints that must never lose steps under load" },
+      { name: "Planetary gearboxes for NEMA 17 / 23 (10:1 – 50:1)", priority: "Medium", use: "High-torque joints without large printed gearboxes" },
+      { name: "HTD 5M / GT2 timing belts and aluminium pulleys", priority: "Medium", use: "Belt reductions on the students' sheet-metal arm" },
+      { name: "Bearings: 608ZZ, 6806/6808 thin-section, 51100-series thrust", priority: "Medium", use: "Rigid, low-friction joints that carry the arm's weight" },
+      { name: "Metal servo horns (25T), aluminium brackets and shaft couplers", priority: "Medium", use: "Mounting heavy servos and motors without flex" },
       { name: "PCA9685 16-channel servo driver", priority: "Medium", use: "Driving many servos from one controller" },
-      { name: "NEMA 23 stepper + TB6600 / DM542 driver", priority: "Medium", use: "Base and shoulder joints that carry more load" },
-      { name: "Planetary-geared NEMA 17 stepper", priority: "Medium", use: "High-torque joints without large printed gearboxes" },
-      { name: "MPU6050 6-axis IMU", priority: "Medium", use: "Tilt sensing, balancing robots, arm orientation" },
-      { name: "KY-040 rotary encoder / A3144 Hall-effect sensor", priority: "Medium", use: "Speed, position and homing feedback" },
-      { name: "Micro limit switches (end-stops)", priority: "Medium", use: "Homing and safe travel limits for every axis" },
-      { name: "Closed-loop stepper (MKS SERVO42C class)", priority: "Future", use: "Stepper joints that cannot lose steps under load" }
+      { name: "Micro limit switches and inductive proximity sensors", priority: "Medium", use: "Homing and safe travel limits for every axis" },
+      { name: "100 kg·cm+ servos (DS51150 class) / 86-frame NEMA 34 steppers", priority: "Future", use: "Next-generation arms with longer reach and heavier payloads" }
     ]},
     { category: "Motors, pumps & other actuators", items: [
       { name: "SG90 micro servos", priority: "High", use: "Lids, gates, barriers and steering" },
@@ -337,7 +340,7 @@ window.SVM_DATA = {
       { name: "LEDs and resistor assortment kits", priority: "High", use: "First circuits for new students" },
       { name: "18650 Li-ion cells with holders and charger", priority: "High", use: "Powering mobile robots" },
       { name: "1 / 2 / 4-channel 5 V relay modules", priority: "High", use: "Switching lights, pumps and bells" },
-      { name: "12 V / 24 V SMPS power supplies", priority: "High", use: "Powering stepper-driven arms safely" },
+      { name: "12 V / 24 V SMPS power supplies", priority: "High", use: "Powering projects and smaller stepper axes safely" },
       { name: "LM2596 / XL4015 buck converters, 2S/3S BMS boards", priority: "Medium", use: "Clean, protected power for boards and motors" },
       { name: "16x2 I2C LCD / 0.96\" OLED display", priority: "Medium", use: "Showing readings and status" },
       { name: "Push buttons, toggle switches, potentiometers, joysticks", priority: "Medium", use: "Manual control and user input" },
@@ -350,8 +353,6 @@ window.SVM_DATA = {
       { name: "PLA+ / ABS / ASA filament", priority: "Medium", use: "Stronger and heat-resistant structural parts" },
       { name: "Carbon-fibre-filled PLA / PETG", priority: "Future", use: "Stiff, lightweight robot arm links" },
       { name: "3D printer spares (0.4 mm nozzles, PEI build plate, PTFE tube)", priority: "Medium", use: "Keeping the school printer running" },
-      { name: "608ZZ / 6800-series bearings", priority: "Medium", use: "Smooth rotating joints in arms and mechanisms" },
-      { name: "GT2 timing belts and pulleys", priority: "Medium", use: "Belt-driven arm joints and linear axes" },
       { name: "8 mm smooth rods, T8 lead screws, shaft couplers", priority: "Medium", use: "Linear motion and Z-axes" },
       { name: "M3 / M4 fastener kits", priority: "Medium", use: "Assembling every mechanism properly" },
       { name: "2020 aluminium extrusion and brackets", priority: "Future", use: "Rigid frames for larger robots" }
@@ -366,7 +367,7 @@ window.SVM_DATA = {
 
   models: [
     { name: "Monthly component kit", text: "Components worth ₹5,000 or more each month, chosen by you from our wishlist." },
-    { name: "Robotics parts for the arm projects", text: "Stepper motors, drivers, encoders and bearings for the students' robotic arms." },
+    { name: "Robotics parts for the arm projects", text: "60 kg servos, NEMA 23 steppers and drivers, encoders, gearboxes and bearings for the lab's robotic arms." },
     { name: "Store credit", text: "Credit on your store that the school redeems against actual project needs." },
     { name: "Educational discount", text: "A standing discount for school orders." },
     { name: "Free samples", text: "Sample boards and sensors that students test and give feedback on." },
@@ -376,7 +377,7 @@ window.SVM_DATA = {
 
   tiers: [
     { name: "Monthly Partner", amount: "₹5,000 / month", period: "in components (minimum)", text: "Keeps the lab stocked every month. You choose the items from our wishlist that match your catalogue." },
-    { name: "Lab Partner", amount: "₹10,000+ / month", period: "in components", text: "Covers consumables plus robotics parts such as stepper motors, drivers and filament for the arm projects." },
+    { name: "Lab Partner", amount: "₹10,000+ / month", period: "in components", text: "Covers consumables plus robotic-arm parts such as 60 kg servos, NEMA 23 steppers, drivers and filament." },
     { name: "Equipment Partner", amount: "By agreement", period: "based on mutually agreed needs", text: "Larger items such as kits, advanced sensors or 3D printing equipment." }
   ],
 
